@@ -1,0 +1,13 @@
+{
+  "name": "digital-influencer",
+  "version": "1.0.0",
+  "description": "AI persona and content generator for social media platforms",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
